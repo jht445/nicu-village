@@ -1,0 +1,251 @@
+.page { animation: fadeUp 0.4s ease both; }
+
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem 5rem;
+}
+
+.header { margin-bottom: 2rem; }
+.header h2 { font-size: 2rem; color: var(--charcoal); margin-bottom: 0.4rem; }
+.header p { color: var(--warm-gray); font-size: 0.9rem; font-weight: 300; }
+
+.communityGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+@media (max-width: 600px) { .communityGrid { grid-template-columns: 1fr; } }
+
+.communityCard {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid rgba(44, 40, 37, 0.07);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.communityCard:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+
+.cardIcon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.communityCard h3 {
+  font-size: 1.1rem;
+  color: var(--charcoal);
+  font-weight: 400;
+}
+
+.communityCard p {
+  font-size: 0.83rem;
+  color: var(--warm-gray);
+  line-height: 1.65;
+  font-weight: 300;
+  flex: 1;
+}
+
+.cardCta {
+  background: none;
+  border: none;
+  font-size: 0.78rem;
+  color: var(--sage-dark);
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  align-self: flex-start;
+  margin-top: 0.25rem;
+  transition: color var(--transition);
+}
+.cardCta:hover { color: var(--sage); }
+
+.psiBanner {
+  background: var(--charcoal);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.psiBannerContent { max-width: 600px; }
+
+.psiBadge {
+  display: inline-block;
+  background: var(--sage);
+  color: white;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.85rem;
+}
+
+.psiBanner h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+}
+
+.psiBanner p {
+  font-size: 0.85rem;
+  color: rgba(250, 247, 242, 0.6);
+  line-height: 1.65;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.psiLink {
+  font-size: 0.82rem;
+  color: var(--sage-mid);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+.psiLink:hover { color: var(--sage); }
+
+.eventsSection { margin-bottom: 2rem; }
+
+.eventsTitle {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 300;
+  color: var(--charcoal);
+  margin-bottom: 1.25rem;
+}
+
+.eventsList {
+  background: white;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(44, 40, 37, 0.07);
+  overflow: hidden;
+}
+
+.eventRow {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.1rem 1.5rem;
+  border-bottom: 1px solid rgba(44, 40, 37, 0.06);
+  transition: background var(--transition);
+}
+.eventRow:last-child { border-bottom: none; }
+.eventRow:hover { background: var(--cream); }
+
+.eventDate {
+  text-align: center;
+  min-width: 40px;
+  flex-shrink: 0;
+}
+
+.eventMonth {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sage-dark);
+  font-weight: 500;
+}
+
+.eventDay {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 300;
+  color: var(--charcoal);
+  line-height: 1;
+}
+
+.eventInfo { flex: 1; min-width: 0; }
+
+.eventInfo h4 {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  margin-bottom: 0.25rem;
+}
+
+.eventInfo p {
+  font-size: 0.78rem;
+  color: var(--warm-gray-light);
+  font-weight: 300;
+}
+
+.eventTypeBadge {
+  font-size: 0.65rem;
+  font-weight: 500;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.webinar { background: #e8eef7; color: #3a5fa0; }
+.inPerson { background: var(--sage-light); color: var(--sage-dark); }
+
+.rsvpBtn {
+  background: var(--sage-light);
+  color: var(--sage-dark);
+  border: none;
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+.rsvpBtn:hover { background: var(--sage-dark); color: white; }
+.rsvpBtn.rsvpd { background: var(--sage-dark); color: white; }
+
+.pizzaCallout {
+  background: var(--cream-dark);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  border: 1px solid rgba(44, 40, 37, 0.08);
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.pizzaEmoji { font-size: 2.5rem; flex-shrink: 0; }
+
+.pizzaCallout h3 {
+  font-size: 1.15rem;
+  color: var(--charcoal);
+  margin-bottom: 0.4rem;
+}
+
+.pizzaCallout p {
+  font-size: 0.83rem;
+  color: var(--warm-gray);
+  line-height: 1.65;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.pizzaBtn {
+  background: var(--gold);
+  color: var(--charcoal);
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: var(--radius-full);
+  font-size: 0.83rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.pizzaBtn:hover { background: var(--charcoal); color: var(--gold); }

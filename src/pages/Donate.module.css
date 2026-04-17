@@ -1,0 +1,232 @@
+.page { animation: fadeUp 0.4s ease both; }
+
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem 5rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, var(--blush) 0%, var(--lavender) 100%);
+  border-radius: var(--radius-xl);
+}
+
+.heroEyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--charcoal);
+  opacity: 0.6;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.hero h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: var(--charcoal);
+  margin-bottom: 0.75rem;
+}
+
+.hero h2 em {
+  font-style: italic;
+  color: var(--blush-deep);
+}
+
+.heroSub {
+  font-size: 0.9rem;
+  color: var(--charcoal);
+  opacity: 0.65;
+  line-height: 1.7;
+  font-weight: 300;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.donateGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+@media (max-width: 600px) { .donateGrid { grid-template-columns: 1fr; } }
+
+.donateCard {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid rgba(44, 40, 37, 0.07);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.donateCard:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+
+.donateIcon { font-size: 2rem; margin-bottom: 0.75rem; display: block; }
+
+.donateCard h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--charcoal);
+  margin-bottom: 0.4rem;
+}
+
+.donateCard p {
+  font-size: 0.82rem;
+  color: var(--warm-gray);
+  line-height: 1.65;
+  font-weight: 300;
+  flex: 1;
+  margin-bottom: 1rem;
+}
+
+.donateCta {
+  background: none;
+  border: none;
+  font-size: 0.8rem;
+  color: var(--sage-dark);
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  align-self: flex-start;
+  transition: color var(--transition);
+}
+.donateCta:hover { color: var(--sage); }
+
+.pizzaCard {
+  grid-column: span 2;
+  background: var(--charcoal);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  transition: transform var(--transition);
+}
+.pizzaCard:hover { transform: translateY(-2px); }
+@media (max-width: 600px) {
+  .pizzaCard { grid-column: span 1; flex-direction: column; }
+}
+
+.pizzaEmoji { font-size: 2.8rem; flex-shrink: 0; }
+
+.pizzaBody h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 300;
+  color: var(--cream);
+  margin-bottom: 0.5rem;
+}
+
+.pizzaBody p {
+  font-size: 0.83rem;
+  color: rgba(250, 247, 242, 0.55);
+  line-height: 1.65;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.pizzaBtn {
+  background: var(--gold);
+  color: var(--charcoal);
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: var(--radius-full);
+  font-size: 0.83rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.pizzaBtn:hover { background: white; color: var(--charcoal); }
+
+.graduateSection {
+  background: var(--cream-dark);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  border: 1px solid rgba(44, 40, 37, 0.08);
+}
+
+.graduateHeader { margin-bottom: 1.5rem; }
+
+.graduateHeader h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--charcoal);
+  margin-bottom: 0.4rem;
+}
+
+.graduateHeader p {
+  font-size: 0.85rem;
+  color: var(--warm-gray);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+.graduateSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.graduateStep {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.stepNum {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--sage-light);
+  color: var(--sage-dark);
+  font-size: 0.78rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.graduateStep p {
+  font-size: 0.85rem;
+  color: var(--charcoal);
+  line-height: 1.6;
+  padding-top: 0.2rem;
+}
+
+.graduateBtn {
+  background: var(--sage-dark);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+  margin-bottom: 1rem;
+}
+.graduateBtn:hover { background: var(--sage); }
+
+.graduateForm {
+  border-top: 1px solid rgba(44, 40, 37, 0.1);
+  padding-top: 1rem;
+}
+
+.formNote {
+  font-size: 0.83rem;
+  color: var(--warm-gray);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+.formNote a {
+  color: var(--sage-dark);
+  font-weight: 500;
+}

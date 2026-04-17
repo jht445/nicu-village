@@ -1,0 +1,175 @@
+.page { animation: fadeUp 0.4s ease both; }
+
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem 5rem;
+}
+
+.header { margin-bottom: 2rem; }
+.header h2 { font-size: 2rem; color: var(--charcoal); margin-bottom: 0.4rem; }
+.header p { color: var(--warm-gray); font-size: 0.9rem; font-weight: 300; }
+
+.setupCard {
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  border: 1px solid rgba(44, 40, 37, 0.07);
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.setupCard h3 {
+  font-size: 1.3rem;
+  color: var(--charcoal);
+  margin-bottom: 1.25rem;
+}
+
+.formRow {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.formGroup { flex: 1; min-width: 160px; }
+
+.formGroup label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--warm-gray);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid rgba(44, 40, 37, 0.15);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  background: var(--cream);
+  color: var(--charcoal);
+  outline: none;
+  transition: border-color var(--transition);
+}
+.formGroup input:focus,
+.formGroup select:focus { border-color: var(--sage); }
+
+.correctedNote {
+  background: var(--sage-light);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.1rem;
+  font-size: 0.82rem;
+  color: var(--sage-dark);
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+
+.correctedIcon { font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
+
+.correctedSub { color: var(--sage); font-weight: 300; }
+
+.setupFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.progressWrap { flex: 1; min-width: 200px; }
+
+.progressLabel {
+  font-size: 0.78rem;
+  color: var(--warm-gray);
+  font-weight: 400;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.progressBar {
+  height: 6px;
+  background: var(--cream-dark);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--sage);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.printBtn {
+  background: var(--blush);
+  color: var(--blush-deep);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.printBtn:hover { background: var(--blush-deep); color: white; }
+
+.filterRow {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.filterBtn {
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-full);
+  border: 1.5px solid rgba(44, 40, 37, 0.15);
+  background: white;
+  font-size: 0.78rem;
+  cursor: pointer;
+  color: var(--warm-gray);
+  transition: all var(--transition);
+}
+.filterBtn:hover { border-color: var(--sage); color: var(--sage-dark); }
+.filterBtn.active { background: var(--sage-dark); color: white; border-color: var(--sage-dark); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+/* Print styles */
+.printCard { display: none; }
+
+@media print {
+  body * { visibility: hidden; }
+  .printCard, .printCard * { visibility: visible; }
+  .printCard {
+    display: block;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    padding: 2rem;
+    background: white;
+  }
+  .printHeader { text-align: center; margin-bottom: 1.5rem; border-bottom: 2px solid #e8f0e9; padding-bottom: 1rem; }
+  .printHeader h2 { font-size: 1.4rem; color: #2c2825; margin-bottom: 0.25rem; }
+  .printName { font-size: 1.8rem; font-family: 'Fraunces', serif; color: #4a6b4e; font-style: italic; }
+  .printMeta { font-size: 0.8rem; color: #6b6560; margin-top: 0.2rem; }
+  .printGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin-bottom: 1.5rem; }
+  .printItem { display: flex; align-items: center; gap: 0.4rem; padding: 0.4rem; border-radius: 6px; border: 1px solid #e8f0e9; font-size: 0.75rem; }
+  .printItem.printReached { background: #e8f0e9; }
+  .printIcon { font-size: 1rem; }
+  .printMilestoneName { color: #2c2825; }
+  .printFooter { text-align: center; font-size: 0.7rem; color: #9c9490; border-top: 1px solid #e8f0e9; padding-top: 0.75rem; }
+}
